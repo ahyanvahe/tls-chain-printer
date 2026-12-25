@@ -41,6 +41,7 @@ go run . -json example.org:443
 - IPv6 addresses must be bracketed, for example `[2001:db8::1]:443`.
 - Private or expired certificates are still printed if the handshake reaches them; verification errors are reported by Go's TLS stack.
 - Servers can send chains in different orders, so treat the index as display order only.
+- JSON timestamps use RFC 3339, so the output is easy to feed into other tools.
 
 ## Tests
 
